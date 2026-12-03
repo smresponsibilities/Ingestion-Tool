@@ -12,7 +12,7 @@ A web-based data engineering tool facilitating high-throughput, bidirectional da
 ![ClickHouse & Flat File Ingestion Dashboard](assets/image.png)
 *Figure 1: ClickHouse and CSV bidirectional pipeline configuration interface.*
 
-* **Portfolio Architecture & Details:** **[https://shivammahajan.com/projects/](https://shivammahajan.com/projects/)**
+**Case study:** [ClickHouse CSV case study](https://shivammahajan.com/projects/clickhouse-ingestion/)
 
 ---
 
